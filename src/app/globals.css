@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --studio-bg: #f6f2e9;
+  --studio-surface: #ffffff;
+  --studio-ink: #1c2430;
+  --studio-muted: #5b6573;
+  --studio-border: #e5dec9;
+}
+
+@theme inline {
+  --color-background: var(--studio-bg);
+  --color-foreground: var(--studio-ink);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-literata), Georgia, Cambria, "Times New Roman", serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background-color: var(--studio-bg);
+  color: var(--studio-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
